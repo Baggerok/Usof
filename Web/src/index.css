@@ -1,0 +1,1141 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --discord-bg: #313338;
+  --discord-surface: #2b2d31;
+  --discord-surface-raised: #383a40;
+  --discord-surface-input: #1e1f22;
+  --discord-border: #3f4147;
+  --discord-text: #f2f3f5;
+  --discord-text-normal: #dbdee1;
+  --discord-text-muted: #949ba4;
+  --discord-accent: #5865f2;
+  --discord-accent-hover: #4752c4;
+  --discord-danger: #f23f43;
+  background: var(--discord-bg);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] body {
+  background: var(--discord-bg);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] :is(
+  .posts-page,
+  .user-profile-page,
+  .user-edit-page,
+  .create-content-page,
+  .auth-page
+) {
+  background: var(--discord-bg);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] :is(
+  .site-header,
+  .post-card,
+  .user-profile-card,
+  .user-edit-card,
+  .user-edit-tabs,
+  .posts-filter-panel,
+  .posts-sort-options,
+  .posts-state,
+  .user-profile-state,
+  .user-profile-error,
+  .user-profile-error a,
+  .user-profile-comment,
+  .create-content-card,
+  .auth-card,
+  .notifications-panel,
+  .header-profile-menu,
+  .header-settings-dialog,
+  .user-hover-card-panel,
+  .create-content-category-options button,
+  .pagination-pages button,
+  .pagination-size select
+) {
+  border-color: var(--discord-border);
+  background-color: var(--discord-surface);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] :is(
+  .site-brand,
+  .header-user-info strong,
+  .post-title,
+  .post-content,
+  .comment-content,
+  .comment-meta strong,
+  .user-profile-identity h1,
+  .user-edit-heading h1,
+  .user-edit-card h2,
+  .user-profile-feed-heading h2,
+  .user-profile-stats strong,
+  .posts-filter-heading,
+  .posts-total strong,
+  .create-content-heading h1,
+  .create-content-categories legend,
+  .header-settings-panel h3,
+  .header-settings-header h2,
+  .auth-title,
+  .user-profile-comment > p,
+  .notifications-panel-header h2,
+  .notification-message,
+  .notification-post-title
+) {
+  color: var(--discord-text);
+}
+
+html[data-theme='dark'] :is(
+  .site-header,
+  .header-profile-menu,
+  .header-settings-dialog,
+  .notifications-panel,
+  .posts-filter-panel,
+  .user-profile-card,
+  .user-edit-card,
+  .user-edit-tabs,
+  .post-card,
+  .user-profile-comment,
+  .create-content-card,
+  .auth-card,
+  .posts-state,
+  .comment-edit-textarea,
+  .posts-sort-options,
+  .posts-filter-toggle,
+  .posts-filter-categories,
+  .user-edit-form input,
+  .user-edit-secondary,
+  .header-settings-select-label select,
+  .site-search,
+  .site-search:focus-within,
+  .pagination-size select
+) {
+  border-color: var(--discord-border);
+  background-color: var(--discord-surface-input);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] :is(
+  .site-search input,
+  .posts-filter-field input[type='date'],
+  .create-content-field input,
+  .create-content-field textarea,
+  .comment-edit-textarea,
+  .user-edit-form input,
+  .header-settings-select-label select,
+  .auth-input input
+) {
+  border-color: var(--discord-border);
+  background-color: var(--discord-surface-input);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] :is(
+  .header-profile-menu-item,
+  .header-settings-tabs button,
+  .header-settings-toggle,
+  .header-settings-select-label,
+  .user-edit-tabs button,
+  .user-profile-tabs button,
+  .post-action-button,
+  .comment-action-button,
+  .posts-sort-option,
+  .posts-filter-field,
+  .posts-filter-checkbox,
+  .posts-filter-toggle,
+  .posts-filter-note,
+  .posts-total,
+  .pagination,
+  .pagination-pages button,
+  .pagination-ellipsis,
+  .user-profile-full-name,
+  .user-profile-stats span,
+  .create-content-heading p,
+  .create-content-field,
+  .create-content-categories small,
+  .comment-meta,
+  .comment-context,
+  .comment-edited,
+  .header-settings-help,
+  .header-settings-toggle
+) {
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] :is(
+  .user-profile-account-details strong,
+  .user-profile-account-details > div > span,
+  .user-profile-account-heading,
+  .user-profile-feed-heading span,
+  .user-profile-state,
+  .posts-filter-note,
+  .posts-total,
+  .comment-meta,
+  .comment-context,
+  .comment-edited,
+  .create-content-kicker,
+  .create-content-field em,
+  .create-content-categories small,
+  .user-edit-heading p,
+  .user-edit-help,
+  .user-edit-form label,
+  .user-edit-form label > span,
+  .header-settings-help,
+  .notification-copy time,
+  .auth-message,
+  .auth-switch
+) {
+  color: var(--discord-text-muted);
+}
+
+html[data-theme='dark'] :is(
+  .notifications-panel-header,
+  .notification-item,
+  .header-settings-tabs,
+  .header-settings-toggle,
+  .user-edit-tabs,
+  .user-profile-stats,
+  .user-profile-stats > div + div,
+  .user-profile-account-details,
+  .user-profile-tabs,
+  .posts-filter-categories,
+  .posts-filter-toggle,
+  .posts-filter-checkbox,
+  .pagination-pages button.is-current,
+  .create-content-tabs,
+  .notification-item,
+  .comment-node-root.comment-node-branch > .comment-card::before,
+  .comment-node-branch:not(.comment-node-root) > .comment-card::before
+) {
+  border-color: var(--discord-border);
+}
+
+html[data-theme='dark'] .notification-item {
+  background-color: var(--discord-surface);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] .notification-item.is-unread {
+  background-color: #353a52;
+}
+
+html[data-theme='dark'] :is(
+  .site-brand-mark,
+  .header-settings-theme-options button.is-selected,
+  .user-edit-primary,
+  .posts-filter-apply,
+  .posts-filter-count,
+  .comment-form-submit,
+  .auth-submit
+) {
+  border-color: var(--discord-accent);
+  background: var(--discord-accent);
+  color: #fff;
+}
+
+html[data-theme='dark'] :is(
+  .site-brand-mark,
+  .header-settings-theme-options button.is-selected,
+  .user-edit-primary,
+  .posts-filter-apply,
+  .comment-form-submit,
+  .auth-submit
+):hover:not(:disabled) {
+  border-color: var(--discord-accent-hover);
+  background: var(--discord-accent-hover);
+}
+
+html[data-theme='dark'] :is(
+  .header-settings-tabs button.is-active,
+  .user-edit-tabs button.is-active,
+  .user-profile-tabs button.is-active,
+  .create-content-tabs button.is-active
+) {
+  border-color: var(--discord-accent);
+  color: var(--discord-text);
+}
+
+html[data-theme='dark'] :is(
+  .posts-sort-option:has(input:checked),
+  .user-edit-tabs button:hover,
+  .create-content-category-options button.is-selected,
+  .create-content-tabs button > span
+) {
+  background: #3c4270;
+  color: #e3e5ff;
+}
+
+html[data-theme='dark'] :is(
+  .header-icon-button,
+  .header-profile-button
+) {
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] :is(
+  .header-icon-button:hover,
+  .header-profile-button:hover,
+  .header-profile-button[aria-expanded='true'],
+  .posts-sort-option:hover:not(:has(input:checked)),
+  .posts-filter-trigger:hover,
+  .posts-filter-trigger.is-open,
+  .posts-filter-close:hover,
+  .posts-filter-toggle:hover,
+  .posts-filter-checkbox:hover,
+  .posts-filter-clear:hover,
+  .user-edit-secondary:hover:not(:disabled),
+  .user-profile-edit-link:hover,
+  .header-profile-menu-item:hover:not(:disabled)
+) {
+  background-color: var(--discord-surface-raised);
+  color: var(--discord-text);
+}
+
+html[data-theme='dark'] :is(
+  .site-search:focus-within,
+  .posts-filter-field input:focus,
+  .create-content-field input:focus,
+  .create-content-field textarea:focus,
+  .comment-edit-textarea:focus,
+  .user-edit-form input:focus,
+  .header-settings-select-label select:focus,
+  .comment-form:focus-within,
+  .header-settings-theme-options button:focus-visible,
+  .user-edit-primary:focus-visible,
+  .user-edit-secondary:focus-visible,
+  .posts-filter-apply:focus-visible,
+  .comment-form-submit:focus-visible,
+  .auth-submit:focus-visible
+) {
+  border-color: var(--discord-accent);
+  outline-color: var(--discord-accent);
+  box-shadow: 0 0 0 2px rgb(88 101 242 / 22%);
+}
+
+html[data-theme='dark'] :is(
+  .user-profile-back,
+  .user-profile-edit-link,
+  .user-edit-back,
+  .header-settings-tabs button.is-active,
+  .user-profile-tabs button.is-active,
+  .user-edit-tabs button.is-active,
+  .comment-action-button,
+  .comment-meta strong,
+  .notifications-mark-all,
+  .auth-forgot-password
+) {
+  color: #aab1ff;
+}
+
+html[data-theme='dark'] :is(
+  .post-vote-button,
+  .post-vote-button:hover,
+  .comment-vote-button,
+  .comment-vote-button:hover,
+  .post-save-button
+) {
+  color: var(--discord-text-muted);
+}
+
+html[data-theme='dark'] .post-vote-button.is-active:not(.is-downvote),
+html[data-theme='dark'] .post-vote-button.is-active:not(.is-downvote):hover,
+html[data-theme='dark'] .comment-vote-button.is-active:not(.is-downvote),
+html[data-theme='dark'] .comment-vote-button.is-active:not(.is-downvote):hover {
+  color: #f47b4a;
+}
+
+html[data-theme='dark'] .post-vote-button.is-active.is-downvote,
+html[data-theme='dark'] .post-vote-button.is-active.is-downvote:hover,
+html[data-theme='dark'] .comment-vote-button.is-active.is-downvote,
+html[data-theme='dark'] .comment-vote-button.is-active.is-downvote:hover {
+  color: #6ea8ff;
+}
+
+html[data-theme='dark'] .post-score,
+html[data-theme='dark'] .comment-rating {
+  color: var(--discord-text);
+}
+
+html[data-theme='dark'] .comment-avatar-shell {
+  border-color: var(--discord-surface-input);
+  background: var(--discord-surface-input);
+}
+
+html[data-theme='dark'] .comment-status {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--discord-text-muted);
+}
+
+html[data-theme='dark'] .comment-meta,
+html[data-theme='dark'] .comment-context,
+html[data-theme='dark'] .comment-edited,
+html[data-theme='dark'] .comment-action-error {
+  color: var(--discord-text-muted);
+}
+
+html[data-theme='dark'] .comment-action-button {
+  color: #c4c9ff;
+}
+
+html[data-theme='dark'] .comment-action-button:hover:not(:disabled),
+html[data-theme='dark'] .comment-delete-button:hover:not(:disabled) {
+  color: #eef0ff;
+}
+
+html[data-theme='dark'] .comment-collapse-button {
+  border-color: var(--discord-border);
+  background: var(--discord-surface-raised);
+  color: var(--discord-text);
+}
+
+html[data-theme='dark'] .comment-form-cancel {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--discord-text);
+}
+
+html[data-theme='dark'] .comment-form-submit {
+  background: var(--discord-accent);
+  color: #fff;
+}
+
+html[data-theme='dark'] .comment-form-submit:hover:not(:disabled) {
+  background: var(--discord-accent-hover);
+}
+
+html[data-theme='dark'] .comment-edit-textarea,
+html[data-theme='dark'] .comment-form-textarea {
+  background: transparent;
+  color: var(--discord-text);
+}
+
+html[data-theme='dark'] .comment-form-textarea::placeholder {
+  color: var(--discord-text-muted);
+}
+
+html[data-theme='dark'] .comment-replies > .comment-node::after {
+  filter: brightness(0.85);
+}
+
+html[data-theme='dark'] .comment-vote-button:not(.is-active):hover,
+html[data-theme='dark'] .post-vote-button:not(.is-active):hover {
+  color: var(--discord-text);
+}
+
+html[data-theme='dark'] :is(
+  .post-save-button,
+  .posts-new-button,
+  .posts-filter-trigger,
+  .user-profile-edit-link,
+  .user-edit-secondary,
+  .user-edit-delete
+) {
+  border-color: var(--discord-border);
+  background-color: var(--discord-surface-raised);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] .posts-new-button span {
+  color: var(--discord-text);
+}
+
+html[data-theme='dark'] .pagination-pages button.is-current,
+html[data-theme='dark'] .pagination-pages button.is-current:hover:not(:disabled) {
+  border-color: var(--discord-accent);
+  background: var(--discord-accent);
+  color: #fff;
+}
+
+html[data-theme='dark'] .posts-state-error,
+html[data-theme='dark'] .user-edit-error,
+html[data-theme='dark'] .user-edit-error-text,
+html[data-theme='dark'] .posts-filter-error {
+  color: #ff777a;
+}
+
+html[data-theme='dark'] :is(
+  .header-icon-button img,
+  .site-search-icon,
+  .posts-new-button img
+) {
+  filter: brightness(0) invert(0.85);
+}
+
+html[data-theme='dark'] .auth-page {
+  background:
+    radial-gradient(ellipse at 18% 22%, rgb(88 101 242 / 12%), transparent 34%),
+    radial-gradient(ellipse at 82% 78%, rgb(30 31 34 / 70%), transparent 38%),
+    linear-gradient(135deg, #313338 0%, #232428 52%, #2b2d31 100%);
+}
+
+html[data-theme='dark'] .auth-avatar {
+  border-color: var(--discord-border);
+  background: var(--discord-accent);
+}
+
+html[data-theme='dark'] .auth-input {
+  background: var(--discord-surface-input);
+}
+
+html[data-theme='dark'] .auth-input-icon {
+  background: #292a2e;
+}
+
+html[data-theme='dark'] .auth-input-icon img {
+  filter: brightness(0) invert(0.8);
+}
+
+html[data-theme='dark'] .user-edit-danger,
+html[data-theme='dark'] .user-edit-delete {
+  border-color: #8e3337;
+}
+
+html[data-theme='dark'] .user-edit-delete {
+  color: #ff777a;
+}
+
+html[data-theme='dark'] .user-edit-delete:hover:not(:disabled) {
+  background: #49282b;
+}
+
+html[data-theme='dark'] .user-edit-heading img,
+html[data-theme='dark'] .user-edit-avatar-preview img,
+html[data-theme='dark'] .user-profile-avatar {
+  border-color: var(--discord-border);
+  background: var(--discord-surface-input);
+}
+
+html[data-theme='dark'] .notification-type-icon {
+  background: #3a3c43;
+}
+
+html[data-theme='dark'] .notification-type-dislike {
+  background: #49282b;
+}
+
+html[data-theme='dark'] .notification-type-subscription {
+  background: #284337;
+}
+
+html[data-theme='dark'] .notification-type-milestone {
+  background: #4a3d25;
+}
+
+html[data-theme='dark'] .notification-unread-dot {
+  background: var(--discord-accent);
+}
+
+html[data-theme='dark'] .header-profile-menu-divider {
+  background: var(--discord-border);
+}
+
+html[data-theme='dark'] .header-profile-menu-logout,
+html[data-theme='dark'] .header-profile-menu-logout:hover:not(:disabled) {
+  color: #ff777a;
+}
+
+html[data-theme='dark'] .header-profile-menu-logout:hover:not(:disabled) {
+  box-shadow: inset 0 0 0 1px #f23f43;
+}
+
+html[data-theme='dark'] :is(
+  .site-brand:focus-visible,
+  .header-icon-button:focus-visible,
+  .header-profile-button:focus-visible,
+  .header-profile-menu-item:focus-visible,
+  .posts-sort-option:has(input:focus-visible),
+  .posts-filter-trigger:focus-visible,
+  .posts-filter-close:focus-visible,
+  .posts-filter-clear:focus-visible,
+  .pagination-pages button:focus-visible,
+  .pagination-size select:focus-visible,
+  .user-profile-back:focus-visible,
+  .user-profile-tabs button:focus-visible,
+  .user-profile-edit-link:focus-visible,
+  .post-details-back:focus-visible,
+  .post-card-clickable:focus-visible
+) {
+  outline-color: var(--discord-accent);
+}
+
+html[data-theme='dark'] :is(
+  .auth-message.error,
+  .auth-message.success,
+  .auth-switch a,
+  .auth-forgot-password:hover,
+  .auth-switch a:hover
+) {
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] {
+  --discord-bg: #313338;
+  --discord-surface: #2b2d31;
+  --discord-surface-raised: #383a40;
+  --discord-surface-input: #1e1f22;
+  --discord-border: #3f4147;
+  --discord-text: #f2f3f5;
+  --discord-text-normal: #dbdee1;
+  --discord-text-muted: #a1a6ad;
+  --discord-accent: #5865f2;
+  --discord-accent-hover: #4752c4;
+}
+
+html[data-theme='dark'] :is(
+  .posts-page,
+  .post-details-page,
+  .user-profile-page,
+  .user-edit-page,
+  .create-content-page
+) {
+  background: var(--discord-bg);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] .site-header {
+  border-color: #1e1f22;
+  background: #1e1f22;
+}
+
+html[data-theme='dark'] :is(
+  .post-card,
+  .user-profile-card,
+  .user-edit-card,
+  .user-edit-tabs,
+  .posts-filter-panel,
+  .posts-sort-options,
+  .posts-state,
+  .post-details-state,
+  .user-profile-error,
+  .user-profile-comment,
+  .create-content-card,
+  .notifications-panel,
+  .header-profile-menu,
+  .header-settings-dialog,
+  .user-hover-card-panel,
+  .comment-form
+) {
+  border-color: var(--discord-border);
+  background: var(--discord-surface);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] .post-card {
+  box-shadow: 0 2px 6px rgb(0 0 0 / 16%);
+}
+
+html[data-theme='dark'] :is(
+  .post-card-clickable:hover,
+  .post-card:hover
+) {
+  border-color: #555860;
+  background: #303238;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 22%);
+}
+
+html[data-theme='dark'] :is(
+  .post-title,
+  .post-content,
+  .post-detail-heading,
+  .comment-content,
+  .comment-rating,
+  .post-score,
+  .user-profile-identity h1,
+  .user-profile-stats strong,
+  .user-profile-feed-heading h2,
+  .user-edit-heading h1,
+  .user-edit-card h2,
+  .posts-filter-heading,
+  .posts-total strong,
+  .post-comments-heading,
+  .create-content-heading h1,
+  .create-content-categories legend,
+  .header-settings-header h2,
+  .header-settings-panel h3,
+  .notifications-panel-header h2,
+  .notification-message,
+  .notification-post-title
+) {
+  color: var(--discord-text);
+}
+
+html[data-theme='dark'] :is(
+  .post-meta,
+  .post-meta-separator,
+  .comment-meta,
+  .comment-context,
+  .comment-edited,
+  .posts-total,
+  .posts-filter-field,
+  .posts-filter-checkbox,
+  .posts-filter-toggle,
+  .posts-filter-note,
+  .pagination,
+  .pagination-pages button,
+  .pagination-ellipsis,
+  .user-profile-full-name,
+  .user-profile-account-details strong,
+  .user-profile-account-details > div > span,
+  .user-profile-account-heading,
+  .user-profile-feed-heading span,
+  .user-profile-stats span,
+  .user-profile-state,
+  .user-edit-help,
+  .user-edit-form label,
+  .user-edit-form label > span,
+  .user-edit-heading p,
+  .create-content-kicker,
+  .create-content-heading p,
+  .create-content-field,
+  .create-content-field em,
+  .create-content-categories small,
+  .header-settings-help,
+  .header-settings-toggle,
+  .header-settings-select-label,
+  .header-user-info strong,
+  .header-user-info span,
+  .notification-copy time
+) {
+  color: var(--discord-text-muted);
+}
+
+html[data-theme='dark'] :is(
+  .post-category,
+  .posts-sort-option:has(input:checked),
+  .posts-filter-toggle,
+  .posts-filter-categories,
+  .create-content-category-options button,
+  .create-content-category-options button.is-selected,
+  .create-content-tabs button > span,
+  .post-action-button,
+  .post-options-menu,
+  .post-options-menu button,
+  .user-edit-secondary,
+  .user-profile-edit-link,
+  .pagination-size select,
+  .pagination-pages button:hover:not(:disabled),
+  .post-save-button,
+  .comment-collapse-button,
+  .comment-edit-textarea,
+  .header-settings-select-label select
+) {
+  border-color: var(--discord-border);
+  background: var(--discord-surface-raised);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] :is(
+  .post-category:hover,
+  .posts-sort-option:hover:not(:has(input:checked)),
+  .posts-filter-toggle:hover,
+  .posts-filter-checkbox:hover,
+  .post-action-button:hover,
+  .post-options-menu button:hover,
+  .user-edit-secondary:hover:not(:disabled),
+  .user-profile-edit-link:hover,
+  .create-content-category-options button:hover,
+  .header-profile-menu-item:hover:not(:disabled),
+  .notifications-mark-all:hover:not(:disabled)
+) {
+  border-color: #555860;
+  background: #404249;
+  color: var(--discord-text);
+}
+
+html[data-theme='dark'] :is(
+  .site-search,
+  .posts-filter-field input[type='date'],
+  .create-content-field input,
+  .create-content-field textarea,
+  .comment-edit-textarea,
+  .user-edit-form input,
+  .header-settings-select-label select,
+  .pagination-size select
+) {
+  border-color: var(--discord-border);
+  background: var(--discord-surface-input);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] :is(
+  .site-search input,
+  .comment-form-textarea,
+  .auth-input input
+) {
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] :is(
+  .site-search input::placeholder,
+  .comment-form-textarea::placeholder,
+  .create-content-field input::placeholder,
+  .create-content-field textarea::placeholder
+) {
+  color: #8e9299;
+}
+
+html[data-theme='dark'] .comment-avatar-shell {
+  border-color: var(--discord-surface);
+  background: var(--discord-surface);
+}
+
+html[data-theme='dark'] .comment-collapse-button {
+  border-color: #555860;
+  background: #383a40;
+  color: #c9caff;
+}
+
+html[data-theme='dark'] .comment-replies > .comment-node::after {
+  filter: brightness(0) invert(0.55);
+}
+
+html[data-theme='dark'] .posts-new-button {
+  border-color: var(--discord-border);
+  background: var(--discord-surface-raised);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] .posts-new-button:hover {
+  background: #404249;
+}
+
+html[data-theme='dark'] :is(
+  .user-profile-tabs,
+  .user-profile-account-details,
+  .user-profile-stats,
+  .user-profile-stats > div + div,
+  .post-detail-heading,
+  .post-detail-layout,
+  .create-content-tabs,
+  .header-settings-tabs,
+  .header-settings-toggle,
+  .notifications-panel-header
+) {
+  border-color: var(--discord-border);
+}
+
+html[data-theme='dark'] :is(
+  .user-profile-back,
+  .user-profile-edit-link,
+  .user-edit-back,
+  .post-details-back,
+  .comment-action-button,
+  .comment-meta strong,
+  .notifications-mark-all,
+  .create-content-back,
+  .create-content-tabs button.is-active,
+  .header-settings-tabs button.is-active
+) {
+  color: #b7baff;
+}
+
+html[data-theme='dark'] :is(
+  .header-settings-tabs button.is-active,
+  .user-profile-tabs button.is-active,
+  .user-edit-tabs button.is-active,
+  .create-content-tabs button.is-active
+) {
+  border-bottom-color: var(--discord-accent);
+}
+
+html[data-theme='dark'] :is(
+  .header-settings-theme-options button.is-selected,
+  .user-edit-primary,
+  .posts-filter-apply,
+  .posts-filter-count,
+  .comment-form-submit,
+  .auth-submit,
+  .pagination-pages button.is-current,
+  .site-brand-mark
+) {
+  border-color: var(--discord-accent);
+  background: var(--discord-accent);
+  color: #fff;
+}
+
+html[data-theme='dark'] :is(
+  .header-settings-theme-options button.is-selected:hover,
+  .user-edit-primary:hover:not(:disabled),
+  .posts-filter-apply:hover,
+  .comment-form-submit:hover:not(:disabled),
+  .auth-submit:hover
+) {
+  border-color: var(--discord-accent-hover);
+  background: var(--discord-accent-hover);
+}
+
+html[data-theme='dark'] :is(
+  .posts-sort-option:has(input:checked),
+  .create-content-category-options button.is-selected,
+  .create-content-tabs button > span,
+  .user-edit-tabs button.is-active
+) {
+  background: #3c4270;
+  color: #e3e5ff;
+}
+
+html[data-theme='dark'] :is(
+  .site-search:focus-within,
+  .posts-filter-field input:focus,
+  .create-content-field input:focus,
+  .create-content-field textarea:focus,
+  .comment-edit-textarea:focus,
+  .user-edit-form input:focus,
+  .header-settings-select-label select:focus,
+  .comment-form:focus-within
+) {
+  border-color: var(--discord-accent);
+  outline: 0;
+  box-shadow: 0 0 0 2px rgb(88 101 242 / 24%);
+}
+
+html[data-theme='dark'] :is(
+  .site-brand:focus-visible,
+  .header-icon-button:focus-visible,
+  .header-profile-button:focus-visible,
+  .header-profile-menu-item:focus-visible,
+  .posts-sort-option:has(input:focus-visible),
+  .posts-filter-trigger:focus-visible,
+  .posts-filter-close:focus-visible,
+  .posts-filter-clear:focus-visible,
+  .pagination-pages button:focus-visible,
+  .pagination-size select:focus-visible,
+  .post-card-clickable:focus-visible,
+  .post-vote-button:focus-visible,
+  .post-action-button:focus-visible,
+  .post-save-button:focus-visible,
+  .post-options-menu button:focus-visible,
+  .comment-action-button:focus-visible,
+  .comment-vote-button:focus-visible,
+  .comment-collapse-button:focus-visible,
+  .post-details-back:focus-visible,
+  .user-profile-back:focus-visible,
+  .user-profile-tabs button:focus-visible,
+  .user-profile-edit-link:focus-visible,
+  .user-edit-back:focus-visible,
+  .user-edit-primary:focus-visible,
+  .user-edit-secondary:focus-visible,
+  .user-edit-delete:focus-visible,
+  .create-content-tabs button:focus-visible,
+  .create-content-category-options button:focus-visible,
+  .create-content-primary:focus-visible
+) {
+  outline-color: var(--discord-accent);
+}
+
+html[data-theme='dark'] :is(
+  .header-icon-button img,
+  .site-search-icon,
+  .posts-new-button img
+) {
+  filter: brightness(0) invert(0.82);
+}
+
+html[data-theme='dark'] .user-edit-danger {
+  border-color: #624044;
+}
+
+html[data-theme='dark'] .user-edit-delete {
+  border-color: #8e3337;
+  background: #3c292c;
+  color: #ff9a9d;
+}
+
+html[data-theme='dark'] .user-edit-delete:hover:not(:disabled) {
+  background: #523034;
+}
+
+html[data-theme='dark'] :is(
+  .user-edit-heading img,
+  .user-edit-avatar-preview img,
+  .user-profile-avatar
+) {
+  border-color: var(--discord-border);
+  background: var(--discord-surface-input);
+}
+
+html[data-theme='dark'] :is(
+  .notification-type-icon,
+  .create-content-category-options button > span
+) {
+  background: #3a3c43;
+}
+
+html[data-theme='dark'] .notification-type-dislike {
+  background: #49282b;
+}
+
+html[data-theme='dark'] .notification-type-subscription {
+  background: #284337;
+}
+
+html[data-theme='dark'] .notification-type-milestone {
+  background: #4a3d25;
+}
+
+html[data-theme='dark'] .notification-unread-dot {
+  background: var(--discord-accent);
+}
+
+html[data-theme='dark'] .header-profile-menu-divider {
+  background: var(--discord-border);
+}
+
+html[data-theme='dark'] :is(
+  .header-profile-menu-logout,
+  .header-profile-menu-logout:hover:not(:disabled),
+  .posts-state-error,
+  .user-edit-error,
+  .user-edit-error-text,
+  .posts-filter-error
+) {
+  color: #ff777a;
+}
+
+html[data-theme='dark'] .auth-page {
+  background:
+    radial-gradient(ellipse at 18% 22%, rgb(88 101 242 / 12%), transparent 34%),
+    radial-gradient(ellipse at 82% 78%, rgb(30 31 34 / 70%), transparent 38%),
+    linear-gradient(135deg, #313338 0%, #232428 52%, #2b2d31 100%);
+}
+
+html[data-theme='dark'] .auth-card {
+  width: min(100%, 410px);
+  padding: 72px 28px 25px;
+  border: 1px solid #3f4147;
+  border-radius: 14px;
+  background: #2b2d31;
+  box-shadow: 0 18px 48px rgb(0 0 0 / 28%);
+}
+
+html[data-theme='dark'] .auth-avatar {
+  top: -42px;
+  width: 82px;
+  height: 82px;
+  border: 5px solid #2b2d31;
+  background: var(--discord-accent);
+}
+
+html[data-theme='dark'] .auth-title {
+  color: var(--discord-text);
+  font-size: 23px;
+}
+
+html[data-theme='dark'] .auth-input {
+  min-height: 46px;
+  border: 1px solid #3f4147;
+  border-radius: 7px;
+  background: #1e1f22;
+}
+
+html[data-theme='dark'] .auth-input:focus-within {
+  outline: 0;
+  border-color: var(--discord-accent);
+  box-shadow: 0 0 0 2px rgb(88 101 242 / 24%);
+}
+
+html[data-theme='dark'] .auth-input-icon {
+  flex-basis: 44px;
+  background: #232428;
+}
+
+html[data-theme='dark'] .auth-input-icon img {
+  filter: brightness(0) invert(0.72);
+}
+
+html[data-theme='dark'] .auth-submit {
+  min-height: 44px;
+  border-radius: 5px;
+  font-size: 14px;
+  letter-spacing: 0.3px;
+  text-transform: none;
+}
+
+html[data-theme='dark'] .auth-switch,
+html[data-theme='dark'] .auth-message {
+  color: var(--discord-text-muted);
+}
+
+html[data-theme='dark'] :is(
+  .auth-switch a,
+  .auth-forgot-password
+) {
+  color: #b7baff;
+}
+
+html[data-theme='dark'] .auth-toast {
+  border-color: #624044;
+  border-left-color: var(--discord-danger);
+  background: #3c292c;
+  color: #ffb6b8;
+}
+
+html[data-theme='dark'] .auth-message.error,
+html[data-theme='dark'] .auth-message.success {
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] .header-profile-menu .header-profile-menu-logout:hover:not(:disabled) {
+  border-color: #f23f43;
+  background: #49282b;
+  box-shadow: inset 0 0 0 1px #f23f43;
+  color: #ff9a9d;
+}
+
+html[data-theme='dark'] .user-hover-card-panel {
+  border-color: var(--discord-border);
+  background-color: var(--discord-surface);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] .user-hover-card-profile-avatar.is-placeholder {
+  border: 0;
+  background-color: transparent;
+  filter: brightness(0) invert(1);
+}
+
+html[data-theme='dark'] .header-settings-theme-options button {
+  border-color: var(--discord-border);
+  background: var(--discord-surface-raised);
+  color: var(--discord-text-normal);
+}
+
+html[data-theme='dark'] .header-settings-theme-options button.is-selected,
+html[data-theme='dark'] .header-settings-theme-options button[aria-pressed='true'] {
+  border-color: var(--discord-accent);
+  background: var(--discord-accent);
+  color: #fff;
+}
+
+html[data-theme='dark'] .header-settings-theme-options button.is-selected:hover,
+html[data-theme='dark'] .header-settings-theme-options button[aria-pressed='true']:hover {
+  border-color: var(--discord-accent-hover);
+  background: var(--discord-accent-hover);
+  color: #fff;
+}
+
+html[data-theme='dark'] .user-hover-card-avatar.is-placeholder,
+html[data-theme='dark'] .profile-placeholder,
+html[data-theme='dark'] .user-profile-avatar.is-placeholder,
+html[data-theme='dark'] .comment-avatar-placeholder {
+  filter: brightness(0) invert(1);
+}
+
+html[data-theme='dark'] .user-profile-avatar.is-placeholder {
+  background-color: transparent;
+}

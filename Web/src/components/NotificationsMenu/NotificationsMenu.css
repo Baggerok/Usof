@@ -1,0 +1,238 @@
+.notifications-menu {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.notifications-trigger {
+  position: relative;
+}
+
+.notifications-badge {
+  position: absolute;
+  top: 1px;
+  right: 0;
+  display: grid;
+  min-width: 17px;
+  height: 17px;
+  place-items: center;
+  padding: 0 4px;
+  border: 2px solid #fff;
+  border-radius: 10px;
+  background: #c9463d;
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.notifications-panel {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 10px);
+  right: -8px;
+  display: flex;
+  flex-direction: column;
+  width: min(380px, calc(100vw - 28px));
+  max-height: min(540px, calc(100vh - 90px));
+  overflow: hidden;
+  border: 1px solid #e1e4e7;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow:
+    0 5px 12px rgb(24 32 40 / 8%),
+    0 16px 36px rgb(24 32 40 / 16%);
+}
+
+.notifications-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 15px;
+  border-bottom: 1px solid #eceef0;
+}
+
+.notifications-panel-header h2 {
+  margin: 0;
+  color: #292d32;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.notifications-mark-all {
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #526b80;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.notifications-mark-all:hover:not(:disabled) {
+  color: #2d465a;
+  text-decoration: underline;
+}
+
+.notifications-mark-all:disabled {
+  cursor: wait;
+  opacity: 0.55;
+}
+
+.notifications-list {
+  display: grid;
+  min-height: 0;
+  flex: 1;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.notification-item {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 13px 15px;
+  border: 0;
+  border-bottom: 1px solid #f0f2f3;
+  background: #fff;
+  color: #3f464d;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.notification-item:hover {
+  background: #f7f9fa;
+}
+
+.notification-item.is-unread {
+  background: #f3f7fa;
+}
+
+.notification-item.is-unread:hover {
+  background: #edf3f7;
+}
+
+.notification-type-icon {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e7edf1;
+  color: #526b80;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.notification-type-milestone {
+  background: #fff1d6;
+  color: #a96d0b;
+  font-size: 15px;
+}
+
+.notification-type-dislike {
+  background: #fbe9e7;
+  color: #b64238;
+}
+
+.notification-vote-icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+  background-color: currentColor;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+  -webkit-mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+}
+
+.notification-vote-icon-like {
+  mask-image: url('/icons/arrow-up-svgrepo-com.svg');
+  -webkit-mask-image: url('/icons/arrow-up-svgrepo-com.svg');
+}
+
+.notification-vote-icon-dislike {
+  mask-image: url('/icons/arrow-down-svgrepo-com.svg');
+  -webkit-mask-image: url('/icons/arrow-down-svgrepo-com.svg');
+}
+
+.notification-type-subscription {
+  background: #e7f2eb;
+  color: #39734b;
+}
+
+.notification-copy {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 4px;
+}
+
+.notification-message,
+.notification-post-title {
+  overflow-wrap: anywhere;
+}
+
+.notification-message {
+  color: #343a40;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.notification-post-title {
+  color: #526b80;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.notification-copy time {
+  color: #89939a;
+  font-size: 10px;
+}
+
+.notification-unread-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  margin-top: 5px;
+  border-radius: 50%;
+  background: #3976a5;
+}
+
+.notifications-state,
+.notifications-error {
+  margin: 0;
+  padding: 20px 16px;
+  color: #77818a;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.notifications-error {
+  color: #a33b32;
+}
+
+.notifications-panel > .notifications-error {
+  padding: 8px 15px;
+  border-bottom: 1px solid #f0e0de;
+}
+
+.notifications-panel-header + .notifications-error + .notifications-state {
+  padding-top: 12px;
+}
+
+.notification-item:focus-visible,
+.notifications-mark-all:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: 2px solid #526b80;
+  outline-offset: -2px;
+}

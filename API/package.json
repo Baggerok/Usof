@@ -1,0 +1,33 @@
+{
+  "name": "vdubskyi-12089",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "test:mass": "node tests/massLikesPostDelete.js",
+    "test:mass:features": "node tests/massFeatures.js",
+    "test:comments": "node tests/commentFeatures.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "ssh://git@git.green-lms.app:22022/challenge-667/vdubskyi-12089.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.3.0",
+    "mysql2": "^3.24.3",
+    "nodemailer": "^9.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

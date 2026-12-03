@@ -1,0 +1,293 @@
+html[data-theme='dark'] .post-details-page {
+  background: var(--discord-bg, #313338);
+  color: var(--discord-text, #f2f3f5);
+}
+
+html[data-theme='dark'] .post-details-state {
+  border-color: rgba(255, 255, 255, 0.08);
+  background: #2b2d31;
+  color: var(--discord-text-muted, #949ba4);
+}
+
+html[data-theme='dark'] .comment-form {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  background: #2b2d31;
+}
+
+html[data-theme='dark'] .comment-form-textarea,
+html[data-theme='dark'] .comment-form-cancel,
+html[data-theme='dark'] .comment-form-submit {
+  color: var(--discord-text, #f2f3f5);
+}
+
+html[data-theme='dark'] .comment-form-textarea::placeholder {
+  color: var(--discord-text-muted, #949ba4);
+}
+
+.post-details-page {
+  min-height: 100vh;
+  background: #fff;
+  color: #292d32;
+}
+
+.post-details-content {
+  display: grid;
+  width: min(100% - 40px, 960px);
+  gap: 16px;
+  margin: 0 auto;
+  padding: 28px 0 64px;
+}
+
+.post-details-back {
+  width: fit-content;
+  color: #526b80;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.post-details-back:hover {
+  color: #2d465a;
+  text-decoration: underline;
+}
+
+.post-details-state {
+  margin: 0;
+  padding: 26px 20px;
+  border: 1px solid #e0e3e6;
+  border-radius: 12px;
+  background: #fff;
+  color: #65707a;
+  font-size: 14px;
+  text-align: center;
+}
+
+.post-details-error {
+  color: #a33b32;
+}
+
+.post-comments-section {
+  display: grid;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.post-comments-heading {
+  margin: 0;
+  color: #292d32;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.comment-form {
+  display: grid;
+  margin-top: 7px;
+  gap: 6px;
+  padding: 9px 11px;
+  border: 1px solid #dce3e8;
+  border-radius: 22px;
+  background: #fff;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.comment-form:focus-within {
+  border-color: #526b80;
+  box-shadow: 0 0 0 2px rgb(82 107 128 / 12%);
+}
+
+.comment-form-label {
+  display: block;
+}
+
+.comment-form-textarea {
+  display: block;
+  width: 100%;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #292d32;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.comment-form-textarea::placeholder {
+  color: #87919a;
+}
+
+.comment-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.comment-form-cancel,
+.comment-form-submit {
+  min-height: 30px;
+  padding: 0 11px;
+  border: 0;
+  border-radius: 18px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.comment-form-cancel {
+  background: #edf1f3;
+  color: #46535c;
+}
+
+.comment-form-submit {
+  background: #1769c2;
+  color: #fff;
+}
+
+.comment-form-cancel:hover:not(:disabled) {
+  background: #e1e7eb;
+}
+
+.comment-form-submit:hover:not(:disabled) {
+  background: #0f59a8;
+}
+
+.comment-form-cancel:focus-visible,
+.comment-form-submit:focus-visible {
+  outline: 2px solid #526b80;
+  outline-offset: 2px;
+}
+
+.comment-form-cancel:disabled,
+.comment-form-submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.comment-form-reply {
+  width: min(calc(100% - 24px), 680px);
+  margin-left: 24px;
+  gap: 4px;
+  padding: 7px 9px;
+  border-radius: 16px;
+}
+
+.comment-form-reply .comment-form-textarea {
+  min-height: 24px;
+  font-size: 13px;
+}
+
+.comment-form-reply .comment-form-cancel,
+.comment-form-reply .comment-form-submit {
+  min-height: 27px;
+  padding: 0 10px;
+  font-size: 11px;
+}
+
+.comment-form-error {
+  margin: 0;
+  color: #a33b32;
+  font-size: 12px;
+}
+
+.comment-tree {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post-details-back:focus-visible {
+  outline: 2px solid #526b80;
+  outline-offset: 3px;
+}
+
+@media (max-width: 560px) {
+  .post-details-content {
+    width: min(100% - 24px, 960px);
+    padding-top: 22px;
+  }
+
+  .comment-form-reply {
+    width: calc(100% - 20px);
+    margin-left: 20px;
+  }
+}
+
+/* Dark theme: individual post details page */
+html[data-theme='dark'] .post-details-page {
+  background: var(--discord-bg, #313338);
+  color: var(--discord-text-normal, #dbdee1);
+}
+
+html[data-theme='dark'] .post-details-back {
+  color: #b7baff;
+}
+
+html[data-theme='dark'] .post-details-back:hover {
+  color: #d1d3ff;
+}
+
+html[data-theme='dark'] .post-details-state {
+  border-color: var(--discord-border, #3f4147);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--discord-text-muted, #a1a6ad);
+}
+
+html[data-theme='dark'] .post-details-error,
+html[data-theme='dark'] .comment-form-error {
+  color: #ff9a9d;
+}
+
+html[data-theme='dark'] .post-comments-heading {
+  color: var(--discord-text, #f2f3f5);
+}
+
+html[data-theme='dark'] .comment-form {
+  border-color: var(--discord-border, #3f4147);
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-theme='dark'] .comment-form:focus-within {
+  border-color: var(--discord-accent, #5865f2);
+  box-shadow: 0 0 0 2px rgb(88 101 242 / 16%);
+}
+
+html[data-theme='dark'] .comment-form-textarea {
+  background: transparent;
+  color: var(--discord-text, #f2f3f5);
+}
+
+html[data-theme='dark'] .comment-form-textarea::placeholder {
+  color: var(--discord-text-muted, #a1a6ad);
+}
+
+html[data-theme='dark'] .comment-form-cancel {
+  background: var(--discord-surface-raised, #383a40);
+  color: var(--discord-text-normal, #dbdee1);
+}
+
+html[data-theme='dark'] .comment-form-cancel:hover:not(:disabled) {
+  background: #404249;
+}
+
+html[data-theme='dark'] .comment-form-submit {
+  background: var(--discord-accent, #5865f2);
+  color: #fff;
+}
+
+html[data-theme='dark'] .comment-form-submit:hover:not(:disabled) {
+  background: var(--discord-accent-hover, #4752c4);
+}
+
+html[data-theme='dark'] .comment-form-cancel:focus-visible,
+html[data-theme='dark'] .comment-form-submit:focus-visible,
+html[data-theme='dark'] .post-details-back:focus-visible {
+  outline-color: var(--discord-accent, #5865f2);
+}

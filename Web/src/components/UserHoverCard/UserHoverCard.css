@@ -1,0 +1,223 @@
+.user-hover-card {
+  position: relative;
+  display: inline-flex;
+  min-width: 0;
+  vertical-align: middle;
+}
+
+.user-hover-card-trigger {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #405b72;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.user-hover-card-trigger:hover {
+  color: #263f54;
+}
+
+.user-hover-card-trigger:focus-visible {
+  border-radius: 3px;
+  outline: 2px solid #526b80;
+  outline-offset: 3px;
+}
+
+.user-hover-card-avatar {
+  display: block;
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-hover-card-avatar.is-placeholder {
+  object-fit: contain;
+  opacity: 0.75;
+}
+
+.user-hover-card-panel {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 7px);
+  left: 0;
+  display: grid;
+  width: 330px;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid #dce3e8;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgb(24 32 40 / 18%);
+  color: #3f464d;
+  font-size: 13px;
+  font-weight: 400;
+  text-align: left;
+  white-space: normal;
+}
+
+.user-hover-card-panel::before {
+  position: absolute;
+  top: -8px;
+  right: 0;
+  left: 0;
+  height: 8px;
+  content: '';
+}
+
+.user-hover-card-header {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 13px;
+}
+
+.user-hover-card-profile-avatar {
+  display: block;
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+  border: 1px solid #e2e8ec;
+  border-radius: 50%;
+  background: #f2f5f7;
+  object-fit: cover;
+}
+
+.user-hover-card-profile-avatar.is-placeholder {
+  padding: 9px;
+  object-fit: contain;
+}
+
+html[data-theme='dark'] .user-hover-card-avatar.is-placeholder,
+html[data-theme='dark'] .user-hover-card-profile-avatar.is-placeholder {
+  border: 0;
+  background: transparent;
+  filter: brightness(0) invert(1);
+}
+
+html[data-theme='dark'] .user-hover-card-trigger,
+html[data-theme='dark'] .user-hover-card-profile-link,
+html[data-theme='dark'] .user-hover-card-stats strong {
+  color: #aab4ff;
+}
+
+html[data-theme='dark'] .user-hover-card-trigger:hover,
+html[data-theme='dark'] .user-hover-card-profile-link:hover {
+  color: #d5d9ff;
+}
+
+html[data-theme='dark'] .user-hover-card-login {
+  color: #f2f3f5;
+}
+
+html[data-theme='dark'] :is(
+  .user-hover-card-full-name,
+  .user-hover-card-stats,
+  .user-hover-card-details,
+  .user-hover-card-message
+) {
+  color: #c4c9d1;
+}
+
+html[data-theme='dark'] .user-hover-card-details strong {
+  color: #a1a6b0;
+}
+
+.user-hover-card-identity {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+}
+
+.user-hover-card-login {
+  color: #293d4e;
+  font-size: 17px;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.user-hover-card-full-name {
+  color: #71808a;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.user-hover-card-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e9ec;
+  color: #71808a;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.user-hover-card-stats span {
+  display: grid;
+  gap: 4px;
+  align-content: start;
+}
+
+.user-hover-card-stats strong {
+  color: #405b72;
+  font-size: 17px;
+}
+
+.user-hover-card-details {
+  display: grid;
+  gap: 10px;
+}
+
+.user-hover-card-details > span {
+  display: grid;
+  gap: 2px;
+  overflow-wrap: anywhere;
+}
+
+.user-hover-card-details strong {
+  color: #87919a;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.user-hover-card-message {
+  color: #71808a;
+  line-height: 1.45;
+}
+
+.user-hover-card-error {
+  color: #a33b32;
+}
+
+.user-hover-card-profile-link {
+  color: #405b72;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.user-hover-card-profile-link:hover {
+  color: #263f54;
+  text-decoration: underline;
+}
+
+.user-hover-card-profile-link:focus-visible {
+  outline: 2px solid #526b80;
+  outline-offset: 3px;
+}
+
+@media (max-width: 560px) {
+  .user-hover-card-panel {
+    width: min(330px, calc(100vw - 36px));
+  }
+}

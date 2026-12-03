@@ -1,0 +1,120 @@
+.pagination {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 20px;
+  color: #65707a;
+  font-size: 12px;
+}
+
+.pagination-navigation {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 12px;
+}
+
+.pagination-size {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.pagination-size select {
+  min-width: 58px;
+  height: 32px;
+  padding: 0 8px;
+  border: 1px solid #dfe3e7;
+  border-radius: 7px;
+  background: #fff;
+  color: #343a40;
+  font: inherit;
+  cursor: pointer;
+}
+
+.pagination-page-count {
+  white-space: nowrap;
+}
+
+.pagination-pages {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pagination-pages button {
+  display: grid;
+  min-width: 32px;
+  height: 32px;
+  place-items: center;
+  padding: 0 7px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: #52616b;
+  font: inherit;
+  cursor: pointer;
+}
+
+.pagination-pages button:hover:not(:disabled) {
+  border-color: #dfe3e7;
+  background: #fff;
+}
+
+.pagination-pages button.is-current:hover:not(:disabled) {
+  border-color: #405b72;
+  background: #405b72;
+  color: #fff;
+}
+
+.pagination-pages button.is-current {
+  border-color: #405b72;
+  background: #405b72;
+  color: #fff;
+  font-weight: 700;
+}
+
+.pagination-pages button:disabled {
+  color: #b0b7bc;
+  cursor: not-allowed;
+}
+
+.pagination-pages button:focus-visible,
+.pagination-size select:focus-visible {
+  outline: 2px solid #526b80;
+  outline-offset: 2px;
+}
+
+.pagination-ellipsis {
+  padding: 0 2px;
+  color: #89939a;
+}
+
+@media (max-width: 560px) {
+  .pagination {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .pagination-navigation {
+    gap: 7px;
+  }
+
+  .pagination-pages {
+    gap: 2px;
+  }
+
+  .pagination-pages button {
+    min-width: 29px;
+    height: 30px;
+    padding: 0 5px;
+  }
+
+  .pagination-size {
+    margin-left: auto;
+  }
+}

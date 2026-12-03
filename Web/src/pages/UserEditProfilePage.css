@@ -1,0 +1,288 @@
+.user-edit-page {
+  min-height: 100vh;
+  background: #f6f7f8;
+  color: #292d32;
+}
+
+.user-edit-content {
+  width: min(100% - 40px, 1040px);
+  margin: 0 auto;
+  padding: 28px 0 64px;
+}
+
+.user-edit-back {
+  display: inline-flex;
+  margin-bottom: 24px;
+  color: #405b72;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.user-edit-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.user-edit-heading img {
+  width: 76px;
+  height: 76px;
+  border: 1px solid #dfe4e8;
+  border-radius: 50%;
+  background: #fff;
+  object-fit: cover;
+}
+
+.user-edit-heading > div {
+  min-width: 0;
+}
+
+.user-edit-heading p {
+  margin: 0 0 5px;
+  color: #77818a;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.user-edit-heading h1 {
+  margin: 0;
+  color: #293d4e;
+  font-size: 25px;
+  overflow-wrap: anywhere;
+}
+
+.user-edit-layout {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  align-items: start;
+  gap: 22px;
+}
+
+.user-edit-tabs {
+  display: grid;
+  gap: 4px;
+  padding: 7px;
+  border: 1px solid #e1e4e8;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.user-edit-tabs button {
+  min-height: 42px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #596873;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.user-edit-tabs button:hover,
+.user-edit-tabs button.is-active {
+  background: #edf1f4;
+  color: #344b5e;
+}
+
+.user-edit-card {
+  display: grid;
+  gap: 17px;
+  padding: 24px;
+  border: 1px solid #e1e4e8;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgb(24 32 40 / 4%);
+}
+
+.user-edit-card h2 {
+  margin: 0;
+  color: #344b5e;
+  font-size: 18px;
+}
+
+.user-edit-help {
+  margin: -8px 0 0;
+  color: #77818a;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.user-edit-help strong {
+  color: #52616b;
+  overflow-wrap: anywhere;
+}
+
+.user-edit-avatar-preview {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-edit-avatar-preview img {
+  width: 132px;
+  height: 132px;
+  border: 1px solid #e1e6e9;
+  border-radius: 50%;
+  background: #f2f5f7;
+  object-fit: cover;
+}
+
+.user-edit-secondary,
+.user-edit-primary,
+.user-edit-delete {
+  display: inline-flex;
+  width: fit-content;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 14px;
+  border: 1px solid #d5dde3;
+  border-radius: 8px;
+  background: #fff;
+  color: #405b72;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.user-edit-secondary input {
+  display: none;
+}
+
+.user-edit-primary {
+  border-color: #405b72;
+  background: #405b72;
+  color: #fff;
+}
+
+.user-edit-primary:hover:not(:disabled) {
+  background: #2d465a;
+}
+
+.user-edit-secondary:hover:not(:disabled) {
+  background: #f2f4f5;
+}
+
+.user-edit-primary:disabled,
+.user-edit-secondary:disabled,
+.user-edit-delete:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.user-edit-form {
+  display: grid;
+  gap: 16px;
+}
+
+.user-edit-form label {
+  display: grid;
+  gap: 7px;
+  color: #52616b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.user-edit-form input {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid #d8dfe4;
+  border-radius: 8px;
+  background: #fff;
+  color: #292d32;
+  font: inherit;
+  font-size: 14px;
+}
+
+.user-edit-form label > span {
+  color: #77818a;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.user-edit-credentials {
+  display: grid;
+  gap: 16px;
+}
+
+.user-edit-danger {
+  border-color: #ead9d7;
+}
+
+.user-edit-delete {
+  border-color: #c9463d;
+  color: #a33b32;
+}
+
+.user-edit-delete:hover:not(:disabled) {
+  background: #fbefee;
+}
+
+.user-edit-error,
+.user-edit-error-text {
+  color: #a33b32;
+}
+
+.user-edit-error-text,
+.user-edit-success {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.user-edit-success {
+  color: #39734b;
+}
+
+.user-edit-state {
+  padding: 30px 0;
+  color: #77818a;
+}
+
+.user-edit-back:focus-visible,
+.user-edit-tabs button:focus-visible,
+.user-edit-primary:focus-visible,
+.user-edit-secondary:focus-visible,
+.user-edit-delete:focus-visible {
+  outline: 2px solid #526b80;
+  outline-offset: 3px;
+}
+
+@media (max-width: 680px) {
+  .user-edit-content {
+    width: min(100% - 28px, 1040px);
+    padding-top: 20px;
+  }
+
+  .user-edit-layout {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .user-edit-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .user-edit-tabs button {
+    text-align: center;
+  }
+
+  .user-edit-card {
+    padding: 19px;
+  }
+
+  .user-edit-avatar-preview img {
+    width: 100px;
+    height: 100px;
+  }
+}
